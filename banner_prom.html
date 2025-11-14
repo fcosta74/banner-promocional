@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Banner Promocional</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="logo.ico" type="image/x-icon">
+</head>
+<body>
+  <h1>Banner Promocional</h1>
+  <div class="form-container">
+    <input type="file" id="imagemProduto" accept="image/*">
+    <input type="text" id="descricao" placeholder="Descrição do produto">
+    <input type="text" id="precoOriginal" placeholder="Preço original">
+    <input type="text" id="precoVista" placeholder="Valor à vista">
+    <input type="text" id="parcelado" placeholder="Valor parcelado">
+    <input type="text" id="classificacao" placeholder="Classificação (ex: 4.8 ⭐)">
+    <select id="frete">
+      <option disabled selected>Tipo de frete</option>
+      <option value="Frete grátis, receba no conforto da sua casa.">Frete grátis, receba no conforto da sua casa</option>
+      <option value="Frete grátis, retira na loja.">Frete grátis, retira na loja</option>
+    </select>
+    <select id="loja">
+      <option disabled selected>Loja</option>
+      <option value="Magazine Luiza">Magazine Luiza</option>
+      <option value="Mercado Livre">Mercado Livre</option>
+    </select>
+    <input type="text" id="link" placeholder="Link para comprar">
+    <select id="temaEstilo">
+      <option disabled selected>Escolha um tema</option>
+      <option value="moderno">Moderno</option>
+      <option value="retrô">Retrô</option>
+      <option value="vibrante">Vibrante</option>
+      <option value="minimalista">Minimalista</option>
+    </select>
+    <button onclick="copiarTexto()">Copiar Texto</button>
+    <button onclick="copiarLink()">Copiar Apenas o Link</button>
+    <button onclick="baixarImagem()">Baixar Imagem</button>
+    <button onclick="compartilharWhatsApp()">Compartilhar no WhatsApp</button>
+  </div>
+  <canvas id="bannerCanvas" width="500" height="680"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
